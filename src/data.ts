@@ -3,6 +3,7 @@ import WasiqDp from "./assets/custom/wasiq.jpeg";
 import DanishDp from "./assets/custom/danish.jpg";
 import WahabDp from "./assets/custom/Wahab.jpeg";
 import SupertokensBlogPost from "./assets/custom/supertokens-blog-post.png";
+import Prc9186Thumbnail from "./assets/custom/prc-9186.svg";
 import ReactStateManagementBlogPostThumbnail from "./assets/custom/react-state-management.png";
 import UnderstandingLargeUnfamiliarCodebases from "./assets/custom/understanding-large-unfamiliar-codebases.webp";
 import OrvalLogo from "./assets/custom/orval-logo.png";
@@ -158,6 +159,15 @@ export const data: DataType = {
     },
   ],
   blog: [
+    {
+      title:
+        "Getting your freelance USD income into Pakistan with PRC code 9186",
+      link: "https://rohanhussain.com/blog/blog/post/freelance-usd-income-pakistan-prc-9186/",
+      description:
+        "How payment routes affect your PRC, the Rippling USD settings to check, and supported Elevate Pay routes for freelance IT income in Pakistan.",
+      thumbnail: Prc9186Thumbnail,
+      datePosted: "November 14, 2026",
+    },
     {
       title:
         "How to incrementally add TypeScript response-types to your React/Svelte/Vue/Angular API data fetching",
